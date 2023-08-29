@@ -1,1 +1,1 @@
-Welcome to the lms wiki!
+Here you'll find the documentation.
