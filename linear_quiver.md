@@ -16,3 +16,8 @@
 
 **Description:** <br>
 **Parameters:** `self`, `L` (list)
+
+`__remove_empties`
+
+**Description:** Continuously removes empty lists from the end of a list until a non-empty list is found.
+**Parameters:** `self`, `L` (list)
